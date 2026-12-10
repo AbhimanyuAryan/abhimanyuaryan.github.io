@@ -65,7 +65,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/projects/";
               },
-            },{id: "post-developing-cloud-based-invoicing-and-pos-agentic-software",
+            },{id: "post-what-makes-a-city-smart",
+        
+          title: "What Makes a City Smart?",
+        
+        description: "Smart cities are more than sensors and dashboards. A look at the systems that actually make a city work — mobility, energy, water, buildings — and why trash, not electricity or transport, is the final boss. Plus how physical modeling and digital twins, including the work we&#39;re doing with Dyad, can help.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/what-makes-a-city-smart/";
+          
+        },
+      },{id: "post-developing-cloud-based-invoicing-and-pos-agentic-software",
         
           title: "Developing Cloud-Based Invoicing and POS Agentic Software",
         
@@ -618,7 +629,12 @@ ninja.data = [{
             },},{id: "news-started-postgraduate-in-marketing-intelligence-at-nova-ims-information-management-school-lisbon-sparkles",
           title: 'Started Postgraduate in Marketing Intelligence at NOVA IMS Information Management School (Lisbon). :sparkles:...',
           description: "",
-          section: "News",},{id: "projects-anthropic-agent",
+          section: "News",},{id: "news-built-dyad-city-a-smart-city-digital-twin-of-lisbon-in-dyad",
+          title: 'Built dyad-city, a smart-city digital twin of Lisbon in Dyad',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_19/";
+            },},{id: "projects-anthropic-agent",
           title: 'Anthropic Agent',
           description: "A Python agent framework built on top of Anthropic&#39;s Claude API, implementing tool use, multi-step reasoning, and autonomous task execution.",
           section: "Projects",handler: () => {
