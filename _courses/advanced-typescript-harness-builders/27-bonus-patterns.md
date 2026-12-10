@@ -44,7 +44,7 @@ execute(
 ```typescript
 export interface ExtensionCommandContext extends ExtensionContext {
   waitForIdle(): Promise<void>;
-  newSession(options?: { /* ... */ }): Promise<{ cancelled: boolean }>;
+  newSession(options?: {/* ... */}): Promise<{ cancelled: boolean }>;
   fork(entryId: string): Promise<{ cancelled: boolean }>;
   // ...
 }

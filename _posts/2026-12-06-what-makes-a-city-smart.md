@@ -239,7 +239,7 @@ Electricity is easy. Transportation is easy. I don't mean simple, but they are e
 
 Trash is the final boss. Waste is decentralized and behavioral: millions of daily decisions about what to buy, throw away and sort, plus an informal sector most dashboards barely see. It is a logistics, land-use, chemistry and market problem at once.
 
-The scale is not a side issue. The World Bank's [*What a Waste 3.0*](https://datatopics.worldbank.org/what-a-waste/trends_in_solid_waste_management.html) estimates the world generated 2.56 billion tonnes of municipal solid waste in 2022, heading for 3.86 billion by 2050, and about 30 percent is still openly dumped or left uncollected. In South Asia only about 67 percent is collected, and informal workers play a central role in collection and sorting. Waste produced an estimated 1.28 billion tonnes of CO₂ equivalent in 2022, mostly methane from landfills and dumps.
+The scale is not a side issue. The World Bank's [_What a Waste 3.0_](https://datatopics.worldbank.org/what-a-waste/trends_in_solid_waste_management.html) estimates the world generated 2.56 billion tonnes of municipal solid waste in 2022, heading for 3.86 billion by 2050, and about 30 percent is still openly dumped or left uncollected. In South Asia only about 67 percent is collected, and informal workers play a central role in collection and sorting. Waste produced an estimated 1.28 billion tonnes of CO₂ equivalent in 2022, mostly methane from landfills and dumps.
 
 <div class="smart-full">
 {% include figure.liquid loading="eager" path="assets/img/posts/what-makes-a-city-smart/trash_ghazipur.jpg" title="Workers on the Ghazipur landfill, Delhi" caption="Workers on top of the Ghazipur landfill in Delhi, 2013. Photo by FacetsOfNonStickPans, <a href='https://commons.wikimedia.org/wiki/File:Workers_on_top_of_Ghazipur_landfill_2013.jpg'>CC BY-SA 4.0, via Wikimedia Commons</a>." class="img-fluid rounded z-depth-1" zoomable=true %}
@@ -300,7 +300,6 @@ The final test is not whether the traffic lights are smart. It is whether the ci
 
 </div>
 
-
 ## A final note: use Julia 1.13 or later
 
 If you try any of this, use Julia 1.13 or later only. It precompiles packages about 30% faster and starts about 20% faster than 1.12, with a smarter garbage collector and better multithreading. [Viral B. Shah's announcement](https://www.linkedin.com/posts/viralbshah_julia-113-highlights-activity-7503812170841923584-7cYw) lists the highlights:
@@ -323,7 +322,7 @@ Julia has come a long way. If you carry baggage from slower versions you used ye
 1. Woetzel, Remes, Boland, et al. "[Smart cities: Digital solutions for a more livable future](https://www.mckinsey.com/capabilities/operations/our-insights/smart-cities-digital-solutions-for-a-more-livable-future)." McKinsey Global Institute, June 5, 2018.
 2. IEEE Innovation at Work. "[What Makes a City Smart?](https://innovationatwork.ieee.org/what-makes-a-city-smart/)"
 3. Lenovo StoryHub. "[Smart city solutions can supercharge environmental efforts in cities both old and new](https://news.lenovo.com/smart-city-solutions-supercharge-environmental-efforts/)." July 17, 2023.
-4. World Bank. [*What a Waste 3.0: Global Snapshot of Solid Waste Management toward Circularity until 2050*](https://datatopics.worldbank.org/what-a-waste/trends_in_solid_waste_management.html).
+4. World Bank. [_What a Waste 3.0: Global Snapshot of Solid Waste Management toward Circularity until 2050_](https://datatopics.worldbank.org/what-a-waste/trends_in_solid_waste_management.html).
 5. Aryan, Abhimanyu. "[dyad-city: Lisbon as a smart-city digital twin in Dyad](https://github.com/aryan-juliahub/dyad-city)." GitHub.
 6. Vemuri, Vrishak. "[How Singapore Deals With Trash](https://medium.com/techtalkers/how-singapore-deals-with-trash-d12e236f81fe)." TechTalkers, Medium, August 20, 2021.
 7. National Environment Agency, Singapore. "[Solid waste management infrastructure in Singapore](https://www.nea.gov.sg/service-and-information/waste-management/solid-waste-management-infrastructure-in-singapore)."

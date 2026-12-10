@@ -17,12 +17,7 @@ String literal union types restrict a value to a known set of strings while allo
 
 ```typescript
 export type KnownApi =
-  | "openai-completions"
-  | "mistral-conversations"
-  | "openai-responses"
-  | "anthropic-messages"
-  | "bedrock-converse-stream"
-  | "google-generative-ai";
+  "openai-completions" | "mistral-conversations" | "openai-responses" | "anthropic-messages" | "bedrock-converse-stream" | "google-generative-ai";
 
 // Allow known strings with autocomplete, but also accept arbitrary strings
 export type Api = KnownApi | (string & {});

@@ -10,7 +10,6 @@ Built [**dyad-city**](https://github.com/aryan-juliahub/dyad-city), a Dyad compo
 
 The region compiles to a single system of equations and simulates a January week in under two minutes, with 291 tests checking conservation laws and hand-derived values.
 
-
 {% include figure.liquid path="/assets/img/news/dyad_city_lisbon.png" class="img-fluid rounded z-depth-1" zoomable=true caption="dyad-city: a smart-city digital twin of Lisbon in Dyad, with its parishes, Metro lines and parish graph." %}
 
 - [dyad-city on GitHub](https://github.com/aryan-juliahub/dyad-city)
